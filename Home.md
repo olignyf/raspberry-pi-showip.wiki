@@ -15,8 +15,6 @@ sudo python install.py
 git clone https://github.com/olignyf/pisetup.git
 cd pisetup
 ./quick.sh
-or 
-./full.sh # to update apt-get repos and system
 ```
 
 
