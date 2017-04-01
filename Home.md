@@ -10,7 +10,7 @@ cd raspberry-pi-showip
 make
 sudo python install.py
 ```
-## Also part of pisetup
+## Also installable via pisetup
 ```
 git clone https://github.com/olignyf/pisetup.git
 cd pisetup
